@@ -1,0 +1,9 @@
+name: sample action
+on: [push]
+
+jobs:
+    run-shell-command:
+        runs-on: ubuntu-latest
+        steps:
+            - name: Echo a string
+              run: echo "This is printed by github action for test project"   
